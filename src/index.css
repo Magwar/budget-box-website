@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --green: #059669;
+  --orange: #F97316;
+  --dark: #0F0F0F;
+  --muted: #6B7280;
+  --light: #F9FAFB;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #0F0F0F;
+  background: #FFFFFF;
+}
